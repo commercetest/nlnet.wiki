@@ -6,8 +6,8 @@ Note: NLnet foundation manages access to the Triple store we need them to provid
 # Installation
 ## Local installation of the Apache Jena tools including their SPARQL command-line tool.
 
-* Java Version 17 LTS (as used by the Apache tools) https://adoptium.net/en-GB/temurin/archive/?version=17 
-* https://jena.apache.org/documentation/tools/
+* https://adoptium.net/en-GB/temurin/archive/?version=17 Java Version 17 LTS (as used by the Apache tools) 
+* https://jena.apache.org/documentation/tools/ Install the command line tools
 
 How to know the installation works? run `sparql --version` as per the Jena docs.
 
