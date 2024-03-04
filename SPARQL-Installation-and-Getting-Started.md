@@ -22,6 +22,7 @@ and then accessed using `localhost`:
 
 `http://localhost:3030/#/dataset/name/query`
 
+More examples are available in https://jena.apache.org/documentation/fuseki2/fuseki-quick-start.html
 
 # Online
 Apache Jena Fuseki provides a web-based query interface. NLnet have a hosted instance, details are available of how to access this for contributors to this repo.
