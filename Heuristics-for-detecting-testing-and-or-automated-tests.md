@@ -13,3 +13,6 @@ Heuristics are fallible indicators a project _may_ include testing and/or tests.
 1. Folders, files, and methods that include the word `test`.
 1. Importing a testing framework such as TestNG or junit in Java projects.
 1. Issues that contain the words 'test', 'tests', or 'testing'.
+
+# Files to exclude?
+At least one of the projects, [github.com/oilshell/oil](https://github.com/oilshell/oil), appears to include a copy of python 2.7.13 which includes its own set of tests. Currently these are counted as being part of that project's repo when we query using the github apis. Should these be excluded, and if so how might we detect their existence automatically in codebases?
